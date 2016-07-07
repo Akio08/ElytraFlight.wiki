@@ -9,10 +9,10 @@ Welcome to the ElytraFlight wiki!
 # Commands :
 
 * **/elytra** : Give to yourself a nice emerald with 80 uses (default in config.yml)
-* **/elytra <number>** : Give to yourself a nice emerald with _n_ uses
+* **/elytra [number]** : Give to yourself a nice emerald with _n_ uses
 * **/elytra particles** : Disable/Enable the particles effects !
 * **/elytra change list** : Show all particles effects !
-* **/elytra change <particles>** : Change the particle effect !
+* **/elytra change [particles]** : Change the particle effect !
 * **/elytra reload** : Reload the config file.
 * **/elytra help** : Show a little help In-Game.
 
